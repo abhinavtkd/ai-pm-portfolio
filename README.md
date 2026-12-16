@@ -2,7 +2,7 @@
 
 **I take enterprise and AI products from 0 to 1, and I build my own products end to end with AI.**
 
-Product Owner / Product Manager with 7.5 years in enterprise SaaS and US healthcare payer platforms. Today I own global delivery platforms used by pursuit teams in 150+ countries, including a 0-to-1 LLM-powered agentic estimation tool that cut manual estimation effort by 60%.
+Product Owner / Product Manager with 8 years in enterprise SaaS and US healthcare payer platforms. Today I own global delivery platforms used by pursuit teams in 150+ countries, including a 0-to-1 LLM-powered agentic estimation tool that cut manual estimation effort by 60%.
 
 ---
 
